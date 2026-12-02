@@ -19,6 +19,9 @@ I reviewed a failed interactive sign-in and a successful sign-in for the same lo
 
 I captured traffic on Kali’s `eth0` interface while pinging the VM from my Windows host. Wireshark showed four ICMP Echo requests and four replies. Windows reported 0% packet loss. The capture confirmed communication in both directions.
 
+<img width="1449" height="552" alt="windows-to-kali-icmp" src="https://github.com/user-attachments/assets/4ed7fdee-3e7c-4f89-bcd3-9d0dbe3d374e" />
+
+
 ## Next steps
 
 1. Add Wazuh and verify which Windows events are collected and which generate alerts.
