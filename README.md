@@ -1,3 +1,4 @@
+[Read the Case 01 investigation report](./case%2001%20windows%20sign-in.md)
 # SOC Home Lab | Endpoint and Network Investigations
 
 **Status:** In progress
